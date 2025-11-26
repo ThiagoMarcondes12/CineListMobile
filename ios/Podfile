@@ -31,4 +31,9 @@ target 'cinelistmmm' do
       # :ccache_enabled => true
     )
   end
+  end
+
+  # Firebase Pods
+  pod 'Firebase/Auth'
+  pod 'Firebase/Firestore'
 end
